@@ -15,7 +15,8 @@
   --g1:#2A55F0;--g2:#1B78D6;--on-g:#FFFFFF;
   --stitch:#B7CDF3;--hdr:rgba(255,255,255,.78);
   --halo:linear-gradient(160deg,#E8F0FF,#B9D2FF);
-  --pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%232F66F5' stroke-opacity='.22' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M28 24v8M24 28h8'/%3E%3C/g%3E%3Cg fill='%232F66F5' fill-opacity='.26'%3E%3Ccircle cx='0' cy='0' r='1.4'/%3E%3Ccircle cx='56' cy='0' r='1.4'/%3E%3Ccircle cx='0' cy='56' r='1.4'/%3E%3Ccircle cx='56' cy='56' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+  --pat:linear-gradient(to right,rgba(47,102,245,.10) 1px,transparent 1px),
+      linear-gradient(to bottom,rgba(47,102,245,.10) 1px,transparent 1px);
   --twill:linear-gradient(transparent,transparent);
   --glow:radial-gradient(900px 520px at 88% -8%,rgba(96,150,255,.26),transparent 62%),radial-gradient(760px 520px at -8% 38%,rgba(120,200,255,.22),transparent 60%),radial-gradient(900px 600px at 70% 105%,rgba(130,120,255,.14),transparent 60%),linear-gradient(180deg,#FFFFFF 0%%,#F1F6FF 100%);
   color-scheme:light;
@@ -30,7 +31,8 @@
     --g1:#A9CBFF;--g2:#74D8EB;--on-g:#0E2140;
     --stitch:rgba(242,180,90,.55);--hdr:rgba(33,57,96,.74);
     --halo:linear-gradient(160deg,#6A90D6,#3B5A94);
-    --pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23BBD2FF' stroke-opacity='.17' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M28 24v8M24 28h8'/%3E%3C/g%3E%3Cg fill='%23BBD2FF' fill-opacity='.22'%3E%3Ccircle cx='0' cy='0' r='1.4'/%3E%3Ccircle cx='56' cy='0' r='1.4'/%3E%3Ccircle cx='0' cy='56' r='1.4'/%3E%3Ccircle cx='56' cy='56' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+    --pat:linear-gradient(to right,rgba(47,102,245,.10) 1px,transparent 1px),
+      linear-gradient(to bottom,rgba(47,102,245,.10) 1px,transparent 1px);
     --twill:repeating-linear-gradient(135deg,rgba(255,255,255,.028) 0 1px,transparent 1px 5px);
     --glow:radial-gradient(900px 520px at 88% -8%,rgba(125,170,255,.30),transparent 62%),radial-gradient(760px 520px at -8% 40%,rgba(94,208,230,.14),transparent 60%),radial-gradient(900px 600px at 70% 108%,rgba(242,180,90,.10),transparent 60%),linear-gradient(165deg,#2B4879 0%,#223A62 48%,#1B2F54 100%);
     color-scheme:dark;
@@ -42,7 +44,8 @@
     --g1:#A9CBFF;--g2:#74D8EB;--on-g:#0E2140;
     --stitch:rgba(242,180,90,.55);--hdr:rgba(33,57,96,.74);
     --halo:linear-gradient(160deg,#6A90D6,#3B5A94);
-    --pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23BBD2FF' stroke-opacity='.17' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M28 24v8M24 28h8'/%3E%3C/g%3E%3Cg fill='%23BBD2FF' fill-opacity='.22'%3E%3Ccircle cx='0' cy='0' r='1.4'/%3E%3Ccircle cx='56' cy='0' r='1.4'/%3E%3Ccircle cx='0' cy='56' r='1.4'/%3E%3Ccircle cx='56' cy='56' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+    --pat:linear-gradient(to right,rgba(47,102,245,.10) 1px,transparent 1px),
+      linear-gradient(to bottom,rgba(47,102,245,.10) 1px,transparent 1px);
     --twill:repeating-linear-gradient(135deg,rgba(255,255,255,.028) 0 1px,transparent 1px 5px);
     --glow:radial-gradient(900px 520px at 88% -8%,rgba(125,170,255,.30),transparent 62%),radial-gradient(760px 520px at -8% 40%,rgba(94,208,230,.14),transparent 60%),radial-gradient(900px 600px at 70% 108%,rgba(242,180,90,.10),transparent 60%),linear-gradient(165deg,#2B4879 0%,#223A62 48%,#1B2F54 100%);
     color-scheme:dark;
@@ -51,7 +54,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavio
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hdr);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);z-index:10}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:var(--twill),var(--pat),var(--glow)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:var(--twill),var(--pat),var(--glow);background-size:auto,32px 32px,32px 32px,auto,auto,auto,auto}
 h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:4px}
